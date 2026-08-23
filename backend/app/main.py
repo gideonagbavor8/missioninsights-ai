@@ -7,6 +7,8 @@ from app.routes import reports
 from app.routes import ai
 from app.routes import health
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title="MissionInsights AI API",
     description="AI-powered space mission data intelligence platform",
